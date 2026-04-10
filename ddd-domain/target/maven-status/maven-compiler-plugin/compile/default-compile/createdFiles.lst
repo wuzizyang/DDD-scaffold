@@ -1,0 +1,7 @@
+com/example/domain/user/service/UserDomainService.class
+com/example/domain/merchant/entity/Merchant.class
+com/example/domain/user/repository/UserRepository.class
+com/example/domain/user/entity/UserStatus.class
+com/example/domain/user/entity/User.class
+com/example/domain/merchant/entity/MerchantStatus.class
+com/example/domain/user/valueobject/Email.class
