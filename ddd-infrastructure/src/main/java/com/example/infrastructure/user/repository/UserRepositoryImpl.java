@@ -4,8 +4,9 @@ import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.example.domain.user.entity.User;
 import com.example.domain.user.entity.UserStatus;
 import com.example.domain.user.repository.UserRepository;
-import com.example.infrastructure.user.persistence.UserDO;
-import com.example.infrastructure.user.persistence.UserMapper;
+import com.example.infrastructure.user.persistence.mybatus.dataobject.UserDO;
+import com.example.infrastructure.user.persistence.mybatus.mapper.UserMapper;
+
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Repository;
 

@@ -4,14 +4,14 @@ server:
 spring:
   application:
     name: ddd-scaffold
-  datasource:
-    url: jdbc:mysql://localhost:3306/ddd_db?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai
-    username: root
-    password: root
-    driver-class-name: com.mysql.cj.jdbc.Driver
-  autoconfigure:
-    exclude:
-      - org.springframework.boot.autoconfigure.orm.jpa.HibernateJpaAutoConfiguration
+  # datasource:
+  #   url: jdbc:mysql://localhost:3306/ddd_db?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai
+  #   username: root
+  #   password: root
+  #   driver-class-name: com.mysql.cj.jdbc.Driver
+  # autoconfigure:
+  #   exclude:
+  #     - org.springframework.boot.autoconfigure.orm.jpa.HibernateJpaAutoConfiguration
 
 mybatis-plus:
   configuration:

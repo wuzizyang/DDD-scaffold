@@ -1,4 +1,5 @@
-com/example/infrastructure/user/persistence/UserDO.class
+com/example/infrastructure/user/persistence/mybatus/dataobject/UserDO.class
+com/example/infrastructure/config/DBConfig.class
 com/example/infrastructure/user/repository/UserRepositoryImpl.class
-com/example/infrastructure/user/persistence/UserMapper.class
+com/example/infrastructure/user/persistence/mybatus/mapper/UserMapper.class
 com/example/infrastructure/config/InfrastructureConfig.class
